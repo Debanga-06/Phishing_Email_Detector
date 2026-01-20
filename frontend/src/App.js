@@ -201,7 +201,7 @@ const App = () => {
           <div className="logo-section">
             <Shield className="logo-icon" />
             <h1>SecureGuard AI</h1>
-            <p>Advanced Phishing & Malware Detection System</p>
+            <p>Advanced Phishing & Malware Detection</p>
           </div>
           
           <div className="login-content">
