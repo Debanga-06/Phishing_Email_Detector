@@ -64,7 +64,6 @@ const App = () => {
       setScanHistory(historyData.scans || []);
       
     } catch (error) {
-      console.error('Error loading user data:', error);
       setError('Failed to load user data');
     } finally {
       setLoading(false);
@@ -125,7 +124,6 @@ const App = () => {
       await loadUserData();
       
     } catch (error) {
-      console.error('Email scan failed:', error);
       setError('Failed to scan email: ' + error.message);
     } finally {
       setLoading(false);
@@ -146,7 +144,6 @@ const App = () => {
       await loadUserData();
       
     } catch (error) {
-      console.error('File scan failed:', error);
       setError('Failed to scan file: ' + error.message);
     } finally {
       setLoading(false);
@@ -167,7 +164,6 @@ const App = () => {
       await APIService.deleteScan(scanId);
       await loadUserData(); // Refresh data
     } catch (error) {
-      console.error('Failed to delete scan:', error);
       setError('Failed to delete scan');
     }
   };
@@ -188,7 +184,6 @@ const App = () => {
       a.click();
       URL.revokeObjectURL(url);
     } catch (error) {
-      console.error('Export failed:', error);
       setError('Failed to export scan history');
     }
   };
